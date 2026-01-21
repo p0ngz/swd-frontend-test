@@ -1,23 +1,75 @@
 {
-    "Home": {
-        "title": "Welcome",
-        "welcomeMessage": "Welcome to the Polygon Shape Viewer!"
+  "Home": {
+    "title": "Welcome",
+    "welcomeMessage": "Welcome to the Polygon Shape Viewer!"
+  },
+  "Language": {
+    "selectLang": "en"
+  },
+  "Cards": {
+    "test1": {
+      "title": "Test 1",
+      "description": "Layout & Style"
     },
-    "Language": {
-        "selectLang": "en"
+    "test2": {
+      "title": "Test 2",
+      "description": "Connect API"
     },
-    "Cards": {
-        "test1": {
-            "title": "Test 1",
-            "description": "Layout & Style"
-        },
-        "test2": {
-            "title": "Test 2",
-            "description": "Connect API"
-        },
-        "test3": {
-            "title": "Test 3",
-            "description": "Form & Table"
-        }
+    "test3": {
+      "title": "Test 3",
+      "description": "Form & Table"
     }
+  },
+  "Layout": {
+    "title": "Layout & Style",
+    "moveShape": "Move shape",
+    "movePosition": "Move position"
+  },
+  "ConnectAPI": {
+    "title": "Connect API"
+  },
+  "FormTable": {
+    "title": "Form & Table",
+    "formData": {
+      "title": "title",
+      "firstName": "Firstname",
+      "lastName": "Lastname",
+      "birthDay": "birthDay",
+      "Nationality": "Nationality",
+      "citizenID": "Citizen ID",
+      "Gender": {
+        "title": "Gender",
+        "male": "Male",
+        "female": "Female"
+      },
+      "Phone": "Mobile Phone",
+      "passport": "Passport No",
+      "salary": "Expected Salary"
+    },
+    "button": {
+      "reset": "Reset",
+      "submit": "Submit"
+    }
+  },
+  "Table": {
+    "isLoading": "Loading...",
+    "Gender": {
+      "title": "Gender",
+      "male": "male",
+      "female": "female"
+    },
+    "Phone": "Mobile Phone",
+    "Nationality": {
+      "title": "Nationality",
+      "thai": "Thai"
+    },
+    "button": {
+      "title": "Managae",
+      "edit": "Edit",
+      "delete": "Delete",
+      "previous": "prev",
+      "next": "next",
+      "selectedAll": "Select All"
+    }
+  }
 }

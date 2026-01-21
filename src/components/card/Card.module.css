@@ -26,6 +26,8 @@
   display: flex;
   flex-direction: column;
   align-items: start;
+  width: 200px;
+  height: 60px;
   gap: 12px;
 }
 

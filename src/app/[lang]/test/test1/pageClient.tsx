@@ -10,8 +10,12 @@ import {
   Trapezoid,
   Parallelogram,
 } from "@/components/polygon/polygon";
+import { Test2Translation } from "@/types/test1Props.types";
 
-export default function Test1Page() {
+interface PageTest1ClientProps {
+  translations: Test2Translation;
+}
+export default function PageClient({ translations }: PageTest1ClientProps) {
   const initialShapes = [
     { id: 1, component: Square },
     { id: 2, component: Circle },
@@ -63,7 +67,7 @@ export default function Test1Page() {
 
   return (
     <div className={styles.container}>
-      <h1 className={styles.title}>Layout & Style</h1>
+      <h1 className={styles.title}>{translations.title}</h1>
       <div id="control-container" className={styles.controlContainer}>
         <div
           id="left-move-shape"
@@ -72,6 +76,7 @@ export default function Test1Page() {
           style={{ cursor: "pointer" }}
         >
           <Triangle rotateDeg={-90} />
+          <div className={styles.cardDescription}>{translations.moveShape}</div>
         </div>
         <div
           id="move-position"
@@ -81,6 +86,9 @@ export default function Test1Page() {
         >
           <Triangle rotateDeg={0} />
           <Triangle rotateDeg={180} />
+          <div className={styles.cardDescription}>
+            {translations.movePosition}
+          </div>
         </div>
         <div
           id="right-move-shape"
@@ -89,6 +97,7 @@ export default function Test1Page() {
           style={{ cursor: "pointer" }}
         >
           <Triangle rotateDeg={90} />
+          <div className={styles.cardDescription}>{translations.moveShape}</div>
         </div>
       </div>
       <div
