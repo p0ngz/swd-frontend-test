@@ -1,0 +1,107 @@
+/* Base card styles */
+.card {
+  border-radius: 8px;
+  min-width: 150px;
+  min-height: auto;
+  padding: 30px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+/* 
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+} */
+
+.cardContainer {
+  width: 100%;
+  height: 100%;
+}
+
+/* Content container */
+.contentContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 12px;
+}
+
+.cardTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.cardDescription {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* HomePage card styles */
+.homepageCard {
+  background: white;
+  color: black;
+  border: none;
+}
+
+.homepageCard .cardTitle {
+  font-size: 1.2rem;
+}
+
+.homepageCard .cardDescription {
+  font-size: 0.8rem;
+}
+
+.homepageCard:hover {
+  /* transform: translateY(-6px); */
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+  cursor: pointer;
+}
+
+.standardCard {
+  background: white;
+  border: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.standardCard .cardTitle {
+  color: #333;
+}
+
+.standardCard .cardDescription {
+  color: #666;
+}
+
+/* @media (max-width: 768px) {
+  .card {
+    padding: 16px;
+  }
+
+  .cardTitle {
+    font-size: 1.25rem;
+  }
+
+  .cardDescription {
+    font-size: 0.95rem;
+  }
+
+  .homepageCard .cardTitle {
+    font-size: 1.5rem;
+  }
+
+  .cardImage {
+    height: 180px;
+  }
+
+  .withImage .cardImage {
+    height: 200px;
+  }
+} */

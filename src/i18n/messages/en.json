@@ -1,0 +1,23 @@
+{
+    "Home": {
+        "title": "Welcome",
+        "welcomeMessage": "Welcome to the Polygon Shape Viewer!"
+    },
+    "Language": {
+        "selectLang": "en"
+    },
+    "Cards": {
+        "test1": {
+            "title": "Test 1",
+            "description": "Layout & Style"
+        },
+        "test2": {
+            "title": "Test 2",
+            "description": "Connect API"
+        },
+        "test3": {
+            "title": "Test 3",
+            "description": "Form & Table"
+        }
+    }
+}

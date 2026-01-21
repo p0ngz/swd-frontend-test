@@ -1,0 +1,190 @@
+.container {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-align: start;
+  color: var(--foreground);
+}
+
+.description {
+  font-size: 1.2rem;
+  color: var(--foreground);
+  opacity: 0.9;
+}
+
+.controlContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 0;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem 4rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 180px;
+  min-height: 140px;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  background: var(--background_1);
+}
+
+.card:active {
+  background: var(--background_2);
+}
+
+.card::after {
+  content: "Move shape";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #6eda78;
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+
+.centerCard {
+  display: flex;
+  flex-direction: row !important;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+
+.centerCard::after {
+  content: "Move position";
+}
+
+.resultContainer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.5rem;
+  margin-top: 3rem;
+  transition: all 0.3s ease;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Default position: Row 1 right, Row 2 left */
+.gridUp .shapeCard:nth-child(1),
+.gridUp .shapeCard:nth-child(2),
+.gridUp .shapeCard:nth-child(3) {
+  margin-left: 100px;
+  margin-right: 0;
+}
+
+.gridUp .shapeCard:nth-child(4),
+.gridUp .shapeCard:nth-child(5),
+.gridUp .shapeCard:nth-child(6) {
+  margin-right: 100px;
+  margin-left: 0;
+}
+
+/* Toggled position: Row 1 left, Row 2 right */
+.gridDown .shapeCard:nth-child(1),
+.gridDown .shapeCard:nth-child(2),
+.gridDown .shapeCard:nth-child(3) {
+  margin-right: 100px;
+  margin-left: 0;
+}
+
+.gridDown .shapeCard:nth-child(4),
+.gridDown .shapeCard:nth-child(5),
+.gridDown .shapeCard:nth-child(6) {
+  margin-left: 100px;
+  margin-right: 0;
+}
+
+.gridUp {
+  transform: translateY(0);
+}
+
+.gridDown {
+  transform: translateY(0);
+}
+
+.shapeCard {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 250px;
+  height: 160px;
+  cursor: pointer;
+}
+
+.shapeCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background: var(--background_1);
+}
+
+.shapeCard:hover :global(.square),
+.shapeCard:hover :global(.rectangle),
+.shapeCard:hover :global(.circle),
+.shapeCard:hover :global(.ellipse),
+.shapeCard:hover :global(.parallelogram) {
+  background: white !important;
+}
+
+.shapeCard:hover :global(.triangle) {
+  border-bottom-color: white;
+}
+
+.shapeCard:hover :global(.trapezoid) {
+  border-bottom-color: white;
+}
+
+.shapeCard:active {
+  background: var(--background_1);
+}
+
+.shapeCard:hover :global(.polygon) {
+  background: white;
+}
+
+.shapeCard:active :global(.triangle) {
+  border-bottom-color: white;
+}
+
+.shapeCard:active :global(.trapezoid) {
+  background: white !important;
+}
+
+@media (max-width: 768px) {
+  .resultContainer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .card {
+    min-width: 150px;
+  }
+}
