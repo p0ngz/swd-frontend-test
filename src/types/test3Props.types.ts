@@ -1,11 +1,19 @@
+export interface TitleTranslation {
+  title: string;
+  mr: string;
+  mrs: string;
+  ms: string;
+}
+
 export interface GenderTranslation {
   title: string;
   male: string;
   female: string;
+  unsex: string;
 }
 
 export interface FormDataTranslation {
-  title: string;
+  Title: TitleTranslation;
   firstName: string;
   lastName: string;
   birthDay: string;
@@ -15,12 +23,6 @@ export interface FormDataTranslation {
   Phone: string;
   passport: string;
   salary: string;
-}
-
-export interface FormTableTranslation {
-  title: string;
-  formData: FormDataTranslation;
-  table: TableTranslation;
 }
 
 export interface NationalityTranslation {
@@ -45,8 +47,38 @@ export interface TableTranslation {
   button: TableButtonTranslation;
 }
 
+export interface ValidationTranslation {
+  titleRequired: string;
+  firstNameRequired: string;
+  firstNameMatch: string;
+  firstNameMin: string;
+  lastNameRequired: string;
+  lastNameMatch: string;
+  lastNameMin: string;
+  birthDayRequired: string;
+  birthDayInvalid: string;
+  birthMonthRequired: string;
+  birthMonthInvalid: string;
+  birthYearRequired: string;
+  birthYearInvalid: string;
+  nationalityRequired: string;
+  citizenIdMatch: string;
+  genderRequired: string;
+  phonePrefixRequired: string;
+  phonePrefixInvalid: string;
+  phoneRequired: string;
+  phoneInvalid: string;
+  salaryRequired: string;
+  salaryInvalid: string;
+}
+
 export interface Test3Translation {
   title: string;
   formData: FormDataTranslation;
+  button: {
+    reset: string;
+    submit: string;
+  };
   table: TableTranslation;
+  validation: ValidationTranslation;
 }

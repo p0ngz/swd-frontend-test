@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import StoreProvider from "@/store/StoreProvider";
 
 export const metadata: Metadata = {
   title: "swd-frontend-test",
@@ -11,5 +12,5 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  return children;
+  return <StoreProvider>{children}</StoreProvider>;
 }

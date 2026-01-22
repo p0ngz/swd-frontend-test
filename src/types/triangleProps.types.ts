@@ -1,4 +1,4 @@
 import type { HTMLAttributes } from "react";
-export interface triangleProps extends HTMLAttributes<HTMLDivElement> {
+export interface TriangleProps extends HTMLAttributes<HTMLDivElement> {
   rotateDeg: number;
 }

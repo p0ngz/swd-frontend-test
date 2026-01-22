@@ -12,7 +12,9 @@ export default async function Test3Page({
   const translation = {
     title: dict.FormTable.title,
     formData: dict.FormTable.formData,
+    button: dict.FormTable.button,
     table: dict.Table,
+    validation: dict.Validation,
   };
   return <PageClient translation={translation} />;
 }

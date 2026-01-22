@@ -1,7 +1,8 @@
 {
   "Home": {
     "title": "Welcome",
-    "welcomeMessage": "Welcome to the Polygon Shape Viewer!"
+    "welcomeMessage": "Welcome to the Polygon Shape Viewer!",
+    "homeBtn": "Home"
   },
   "Language": {
     "selectLang": "en"
@@ -31,7 +32,12 @@
   "FormTable": {
     "title": "Form & Table",
     "formData": {
-      "title": "title",
+      "Title": {
+        "title": "Title",
+        "mr": "Mr.",
+        "mrs": "Mrs.",
+        "ms": "Ms."
+      },
       "firstName": "Firstname",
       "lastName": "Lastname",
       "birthDay": "birthDay",
@@ -40,7 +46,8 @@
       "Gender": {
         "title": "Gender",
         "male": "Male",
-        "female": "Female"
+        "female": "Female",
+        "unsex": "unsex"
       },
       "Phone": "Mobile Phone",
       "passport": "Passport No",
@@ -48,7 +55,8 @@
     },
     "button": {
       "reset": "Reset",
-      "submit": "Submit"
+      "submit": "Submit",
+      "edit": "แก้ไขข้อมูล"
     }
   },
   "Table": {
@@ -56,7 +64,8 @@
     "Gender": {
       "title": "Gender",
       "male": "male",
-      "female": "female"
+      "female": "female",
+      "unsex": "unsex"
     },
     "Phone": "Mobile Phone",
     "Nationality": {
@@ -71,5 +80,29 @@
       "next": "next",
       "selectedAll": "Select All"
     }
+  },
+  "Validation": {
+    "titleRequired": "Title is required",
+    "firstNameRequired": "First name is required",
+    "firstNameMatch": "First name must be English or Thai characters",
+    "firstNameMin": "First name must be at least 2 characters",
+    "lastNameRequired": "Last name is required",
+    "lastNameMatch": "Last name must be English or Thai characters",
+    "lastNameMin": "Last name must be at least 2 characters",
+    "birthDayRequired": "Birth day is required",
+    "birthDayInvalid": "Invalid day (1-31)",
+    "birthMonthRequired": "Birth month is required",
+    "birthMonthInvalid": "Invalid month (1-12)",
+    "birthYearRequired": "Birth year is required",
+    "birthYearInvalid": "Invalid year (1900-2600)",
+    "nationalityRequired": "Nationality is required",
+    "citizenIdMatch": "Citizen ID must be numbers",
+    "genderRequired": "Gender is required",
+    "phonePrefixRequired": "Phone prefix is required",
+    "phonePrefixInvalid": "Invalid phone prefix",
+    "phoneRequired": "Phone number is required",
+    "phoneInvalid": "Invalid phone number",
+    "salaryRequired": "Salary is required",
+    "salaryInvalid": "Salary must be a number"
   }
 }

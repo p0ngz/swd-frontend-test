@@ -66,7 +66,7 @@ export default function PageClient({ translations }: PageTest1ClientProps) {
   };
 
   return (
-    <div className={styles.container}>
+    <div id="test1-page-client">
       <h1 className={styles.title}>{translations.title}</h1>
       <div id="control-container" className={styles.controlContainer}>
         <div

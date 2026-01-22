@@ -1,6 +1,6 @@
-import type { triangleProps } from "@/types/triangleProps.types";
+import type { TriangleProps } from "@/types/triangleProps.types";
 import styles from "./polygon.module.css";
-const Triangle = ({ rotateDeg }: triangleProps) => {
+const Triangle = ({ rotateDeg }: TriangleProps) => {
   return (
     <div
       id="triangle"
