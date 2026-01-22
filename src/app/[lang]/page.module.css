@@ -1,0 +1,9 @@
+.page {
+  font-family: var(--font-geist-sans);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+  height: 100vh;
+}

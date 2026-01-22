@@ -1,13 +1,8 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background_1: #ffa200;
+  --background_2: #6eda78;
+  --foreground: #2c2929;
+  --gray: #888888;
 }
 
 html,
@@ -16,9 +11,18 @@ body {
   overflow-x: hidden;
 }
 
+html {
+  background: linear-gradient(
+    90deg,
+    var(--background_2) 0%,
+    var(--background_1) 100%
+  );
+  background-attachment: fixed;
+}
+
 body {
   color: var(--foreground);
-  background: var(--background);
+  background: transparent;
   font-family: Arial, Helvetica, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -35,8 +39,8 @@ a {
   text-decoration: none;
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   html {
-    color-scheme: dark;
+    color-scheme: light;
   }
-}
+} */

@@ -1,0 +1,108 @@
+{
+  "Home": {
+    "title": "ยินดีต้อนรับ",
+    "welcomeMessage": "ยินดีต้อนรับสู่โปรแกรมดูรูปทรงหลายเหลี่ยม!",
+    "homeBtn": "หน้าหลัก"
+  },
+  "Language": {
+    "selectLang": "th"
+  },
+  "Cards": {
+    "test1": {
+      "title": "แบบทดสอบตอนที่ 1",
+      "description": "การจัดการหน้าเว็บ"
+    },
+    "test2": {
+      "title": "แบบทดสอบตอนที่ 2",
+      "description": "การเชื่อมต่อ API"
+    },
+    "test3": {
+      "title": "แบบทดสอบตอนที่ 3",
+      "description": "การจัดการหน้าฟอร์ม"
+    }
+  },
+  "Layout": {
+    "title": "การจัดการหน้าเว็บ",
+    "moveShape": "เลื่อนรูปแบบ",
+    "movePosition": "เปลี่ยนตำแหน่ง"
+  },
+  "ConnectAPI": {
+    "title": "การเชื่อมต่อ API"
+  },
+  "FormTable": {
+    "title": "การจัดการหน้าฟอร์ม",
+    "formData": {
+      "Title": {
+        "title": "คำนำหน้า",
+        "mr": "นาย",
+        "mrs": "นาง",
+        "ms": "นางสาว"
+      },
+      "firstName": "ชื่อจริง",
+      "lastName": "นามสกุล",
+      "birthDay": "วันเกิด",
+      "Nationality": "สัญชาติ",
+      "citizenID": "เลขบัตรประชาชน",
+      "Gender": {
+        "title": "เพศ",
+        "male": "ผู้ชาย",
+        "female": "ผู้หญิง",
+        "unsex": "ไม่ระบุ"
+      },
+      "Phone": "หมายเลขโทรศัพท์มือถือ",
+      "passport": "หนังสือเดินทาง",
+      "salary": "เงินเดือนที่คาดหวัง"
+    },
+    "button": {
+      "reset": "ล้างข้อมูล",
+      "submit": "ส่งข้อมูล",
+      "edit": "แก้ไขข้อมูล"
+    }
+  },
+  "Table": {
+    "isLoading": "กำลังโหลด...",
+    "Gender": {
+      "title": "เพศ",
+      "male": "ผู้ชาย",
+      "female": "ผู้หญิง",
+      "unsex": "ไม่ระบุ"
+    },
+    "Phone": "หมายเลขโทรศัพท์มือถือ",
+    "Nationality": {
+      "title": "สัญชาติ",
+      "thai": "ไทย"
+    },
+    "button": {
+      "title": "จัดการ",
+      "edit": "แก้ไข",
+      "delete": "ลบ",
+      "previous": "ก่อนหน้า",
+      "next": "ถัดไป",
+      "selectedAll": "เลือกทั้งหมด"
+    }
+  },
+  "Validation": {
+    "titleRequired": "กรุณาเลือกคำนำหน้า",
+    "firstNameRequired": "กรุณากรอกชื่อจริง",
+    "firstNameMatch": "ชื่อจริงต้องเป็นตัวอักษรภาษาอังกฤษหรือไทยเท่านั้น",
+    "firstNameMin": "ชื่อจริงต้องมีอย่างน้อย 2 ตัวอักษร",
+    "lastNameRequired": "กรุณากรอกนามสกุล",
+    "lastNameMatch": "นามสกุลต้องเป็นตัวอักษรภาษาอังกฤษหรือไทยเท่านั้น",
+    "lastNameMin": "นามสกุลต้องมีอย่างน้อย 2 ตัวอักษร",
+    "birthDayRequired": "กรุณากรอกวันเกิด",
+    "birthDayInvalid": "วันไม่ถูกต้อง (1-31)",
+    "birthMonthRequired": "กรุณากรอกเดือนเกิด",
+    "birthMonthInvalid": "เดือนไม่ถูกต้อง (1-12)",
+    "birthYearRequired": "กรุณากรอกปีเกิด",
+    "birthYearInvalid": "ปีไม่ถูกต้อง (1900-2600)",
+    "nationalityRequired": "กรุณาเลือกสัญชาติ",
+    "citizenIdMatch": "เลขบัตรประชาชนต้องเป็นตัวเลขเท่านั้น",
+    "genderRequired": "กรุณาเลือกเพศ",
+    "phonePrefixRequired": "กรุณากรอกรหัสประเทศ",
+    "phonePrefixInvalid": "รหัสประเทศไม่ถูกต้อง",
+    "phoneRequired": "กรุณากรอกหมายเลขโทรศัพท์",
+    "phoneInvalid": "หมายเลขโทรศัพท์ไม่ถูกต้อง",
+    "salaryRequired": "กรุณากรอกเงินเดือนที่คาดหวัง",
+    "salaryInvalid": "เงินเดือนต้องเป็นตัวเลขเท่านั้น"
+  }
+}
